@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tide-Locked Observatory — an escape room</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a1218; }
+  #stage { position: fixed; inset: 0; display: grid; place-items: center; }
+  #game { display: block; touch-action: none; cursor: pointer; box-shadow: 0 18px 60px rgba(0,0,0,0.55); }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="The Tide-Locked Observatory: an escape room. Search the room, open three chained locks, and leave before dawn."></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
